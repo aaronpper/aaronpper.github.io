@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xiuren这就是阿朱_阿朱写真作品_人像摄影专题</title>
+<meta name="description" content="xiuren这就是阿朱专题页，汇集阿朱写真作品、拍摄风格解析、幕后花絮与最新资讯，带你看懂这组人像摄影的构图与色彩语言。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5d7c;
+  --brand-dark:#1e3f56;
+  --brand-light:#6fa5c4;
+  --accent:#c98a4b;
+  --ink:#22303a;
+  --muted:#5f6f7a;
+  --line:#d9e2e8;
+  --bg:#f4f7f9;
+  --card:#ffffff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.9rem 0;
+}
+.logo{
+  font-size:1.25rem;font-weight:700;color:var(--brand-dark);
+  letter-spacing:.5px;white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav{display:flex;gap:1.6rem;font-size:.95rem}
+.nav a{
+  padding:.35rem 0;color:var(--muted);border-bottom:2px solid transparent;
+  transition:color .25s,border-color .25s;
+}
+.nav a:hover,.nav a:focus-visible,.nav a.active{color:var(--brand-dark);border-color:var(--accent);outline:none}
+.menu-btn{
+  display:none;background:none;border:1px solid var(--line);border-radius:8px;
+  width:44px;height:40px;font-size:1.2rem;color:var(--brand-dark);cursor:pointer;
+}
+.menu-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;
+  background:linear-gradient(135deg,#1e3f56 0%,#2f5d7c 55%,#4a7d9d 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(201,138,75,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+  padding:5rem 0 4.5rem;position:relative;z-index:1;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.28;margin-bottom:1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#f0c18a}
+.hero p{color:#dbe7ef;font-size:1.02rem;max-width:34em;margin-bottom:1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-size:.95rem;
+  transition:transform .2s,background .25s,color .25s,box-shadow .25s;cursor:pointer;
+  border:1px solid transparent;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#b77a3c;transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.2)}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.35);
+  transform:rotate(1.5deg);
+}
+.hero-figure img{aspect-ratio:4/5;object-fit:cover;width:100%}
+
+/* 通用区块 */
+section{padding:4.2rem 0}
+.section-head{margin-bottom:2.2rem}
+.kicker{
+  font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);
+  font-weight:700;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.4rem,2.8vw,2rem);color:var(--brand-dark);line-height:1.35}
+h3{font-size:1.12rem;color:var(--brand-dark);margin-bottom:.5rem}
+.lede{color:var(--muted);max-width:46em;margin-top:.7rem}
+
+/* 简介 */
+.intro-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:1.5rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(31,63,86,.1);border-color:var(--brand-light)}
+.stat strong{display:block;font-size:1.9rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.9rem;color:var(--muted)}
+
+/* 风格解析 */
+.style-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.5rem}
+.style-card{
+  background:var(--card);border-radius:16px;overflow:hidden;border:1px solid var(--line);
+  transition:transform .28s,box-shadow .28s;
+}
+.style-card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(31,63,86,.14)}
+.style-card img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.style-card:hover img{transform:scale(1.05)}
+.style-card .body{padding:1.3rem}
+.style-card p{color:var(--muted);font-size:.94rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem}
+.tag{
+  font-size:.78rem;padding:.22rem .7rem;border-radius:999px;
+  background:#eaf2f7;color:var(--brand-dark);border:1px solid #d4e3ed;
+}
+
+/* 筛选与图集 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.88rem;color:var(--muted);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.search-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.search-row input{
+  flex:1 1 240px;padding:.62rem 1rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;color:var(--ink);background:#fff;
+}
+.search-row input:focus{outline:2px solid var(--brand-light);outline-offset:1px;border-color:var(--brand-light)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.3rem}
+.work{
+  background:var(--card);border-radius:14px;overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.work:hover{transform:translateY(-5px);box-shadow:0 16px 32px rgba(31,63,86,.13)}
+.work img{aspect-ratio:4/5;object-fit:cover}
+.work-info{padding:1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.work-info h3{font-size:1rem;margin:0}
+.work-info p{font-size:.86rem;color:var(--muted);flex:1}
+.work-meta{display:flex;align-items:center;justify-content:space-between;font-size:.82rem;color:var(--muted)}
+.actions{display:flex;gap:.4rem;align-items:center}
+.icon-btn{
+  background:#f2f6f9;border:1px solid var(--line);border-radius:8px;
+  padding:.28rem .55rem;font-size:.8rem;color:var(--muted);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.icon-btn:hover{background:#e6eff5;color:var(--brand-dark)}
+.icon-btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.icon-btn:focus-visible{outline:2px solid var(--brand-light);outline-offset:2px}
+.empty{color:var(--muted);padding:2rem;text-align:center;grid-column:1/-1}
+
+/* 幕后与资讯 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split-img{border-radius:16px;overflow:hidden;box-shadow:0 18px 40px rgba(31,63,86,.14)}
+.split-img img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.split-text p{color:var(--muted);margin-bottom:.9rem}
+.note{
+  border-left:3px solid var(--accent);padding:.4rem 0 .4rem 1rem;
+  color:var(--brand-dark);font-size:.95rem;background:#fff;border-radius:0 10px 10px 0;
+}
+
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.2rem 1.4rem;
+  display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-start;justify-content:space-between;
+  transition:border-color .25s,box-shadow .25s;
+}
+.news-item:hover{border-color:var(--brand-light);box-shadow:0 12px 26px rgba(31,63,86,.09)}
+.news-item .date{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.05em}
+.news-item p{color:var(--muted);font-size:.92rem;margin-top:.35rem}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+.qa{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.qa button{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.3rem;
+  font-size:1rem;color:var(--brand-dark);cursor:pointer;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;font-weight:600;
+}
+.qa button:focus-visible{outline:2px solid var(--brand-light);outline-offset:-2px}
+.qa .plus{color:var(--accent);font-size:1.15rem;transition:transform .25s}
+.qa.open .plus{transform:rotate(45deg)}
+.qa .answer{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+  color:var(--muted);font-size:.94rem;
+}
+.qa.open .answer{max-height:220px}
+.qa .answer p{padding:0 1.3rem 1.1rem}
+
+/* 页脚 */
+footer{
+  background:var(--brand-dark);color:#c9dae6;padding:3rem 0 2rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer a{color:#a8c2d3;font-size:.9rem;display:block;padding:.2rem 0;transition:color .2s}
+footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;
+  font-size:.82rem;color:#8fa9ba;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+
+/* Toast 与回顶 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,150%);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;opacity:0;transition:transform .35s,opacity .35s;z-index:99;
+  box-shadow:0 12px 28px rgba(0,0,0,.25);
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.totop{
+  position:fixed;right:1.4rem;bottom:1.6rem;width:48px;height:48px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 22px rgba(31,63,86,.3);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:60;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+.totop:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.6rem 0 3.2rem}
+  .hero-figure{transform:none;max-width:520px}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.96rem}
+  .menu-btn{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;
+    background:#fff;border-bottom:1px solid var(--line);padding:0 4%;gap:0;
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .nav.open{max-height:340px}
+  .nav a{padding:.85rem 0;border-bottom:1px solid #eef3f6}
+  section{padding:3rem 0}
+  .hero h1{font-size:1.72rem}
+  .gallery{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top">xiuren<span>这就是阿朱</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav" id="navMenu" aria-label="主导航">
+      <a href="#about">专题简介</a>
+      <a href="#style">风格解析</a>
+      <a href="#works">作品图集</a>
+      <a href="#behind">拍摄幕后</a>
+      <a href="#news">最新资讯</a>
+      <a href="#faq">常见疑问</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="kicker">Xiuren · Portrait Series</p>
+        <h1>xiuren这就是阿朱：一组<em>人像写真</em>的光影与情绪</h1>
+        <p>“xiuren这就是阿朱”是本次人像摄影专题的完整主题。我们围绕阿朱的个人特质、拍摄节奏与色彩取向，梳理了十二组风格各异的写真作品，从自然光外景到室内低照度氛围，逐层拆解背后的构图思路与保留细节的处理方式。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品图集</a>
+          <a class="btn btn-ghost" href="#style">查看风格解析</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80" alt="xiuren这就是阿朱专题中，阿朱在自然光下的侧脸人像写真" loading="lazy" width="800" height="1000">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">About the Series</p>
+        <h2>关于「xiuren这就是阿朱」这场拍摄</h2>
+        <p class="lede">整个专题的起点很简单：阿朱身上的松弛感与镜头感并不冲突。我们希望用统一的色彩逻辑，把这种真实气质稳定地记录下来，而不是依赖夸张的造型与滤镜。</p>
+      </div>
+      <div class="intro-grid">
+        <div class="stat">
+          <strong>12</strong>
+          <span>组独立写真作品，涵盖室外自然光与室内氛围布光</span>
+        </div>
+        <div class="stat">
+          <strong>4</strong>
+          <span>种色彩方案：暖阳、冷调灰蓝、低饱和米白、夜间霓虹</span>
+        </div>
+        <div class="stat">
+          <strong>3</strong>
+          <span>个拍摄场景：滨江步道、旧式庭院、城市天台</span>
+        </div>
+        <div class="stat">
+          <strong>98%</strong>
+          <span>成片保留皮肤真实质感，仅做基础曝光与色彩校正</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="style">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Style Analysis</p>
+        <h2>四组风格解析：xiuren这就是阿朱的画面语言</h2>
+        <p class="lede">每一组作品都对应一种情绪坐标。下面四张卡片分别说明了光线方向、构图取舍与后期思路，方便你对照图集理解。</p>
+      </div>
+      <div class="style-grid">
+        <article class="style-card">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=80" alt="xiuren这就是阿朱暖阳风格人像，逆光下的发丝光与柔和肤色" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>暖阳逆光</h3>
+            <p>选择下午四点半之后的低角度日光，让发丝呈现自然金边。镜头略微逆光，用反光板补起面部阴影，色彩偏暖但不过分饱和，整体观感接近肉眼所见。</p>
+            <div class="tags"><span class="tag">逆光</span><span class="tag">肤色还原</span><span class="tag">自然光</span></div>
+          </div>
+        </article>
+        <article class="style-card">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80" alt="xiuren这就是阿朱冷调灰蓝风格人像，城市背景下阿朱的冷静侧影" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>冷调灰蓝</h3>
+            <p>城市建筑与阴天光线天然提供冷色基底。人物置于画面三分线，背景保持几何结构，让阿朱的姿态成为视觉焦点，后期只压低高光，保留灰阶层次。</p>
+            <div class="tags"><span class="tag">城市</span><span class="tag">几何构图</span><span class="tag">低饱和</span></div>
+          </div>
+        </article>
+        <article class="style-card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80" alt="xiuren这就是阿朱米白低饱和风格人像，室内窗边的柔和肖像" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>米白柔光</h3>
+            <p>室内侧窗的散射光是最稳定的光源。我们让阿朱靠近窗边，使用浅景深分离背景，画面中大量留白，情绪安静而克制，适合近景与半身构图。</p>
+            <div class="tags"><span class="tag">浅景深</span><span class="tag">留白</span><span class="tag">近景</span></div>
+          </div>
+        </article>
+        <article class="style-card">
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=80" alt="xiuren这就是阿朱夜间霓虹风格人像，天台上的城市灯光氛围照" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>夜色霓虹</h3>
+            <p>夜间拍摄的关键在于控制色温冲突。城市灯牌提供暖光，我们用小型LED补冷光平衡肤色，让阿朱在斑斓背景中依然保持清晰轮廓与干净的面部细节。</p>
+            <div class="tags"><span class="tag">夜景</span><span class="tag">色温平衡</span><span class="tag">氛围</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Gallery</p>
+        <h2>作品图集：按风格与场景筛选</h2>
+        <p class="lede">输入关键词或点击标签，即时筛选「xiuren这就是阿朱」图集。每张作品都可以点赞与收藏，状态会实时反馈。</p>
+      </div>
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="搜索作品名称或场景，例如：天台、逆光、庭院" aria-label="搜索作品">
+      </div>
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="作品标签筛选">
+        <button class="chip active" data-tag="全部">全部</button>
+        <button class="chip" data-tag="自然光">自然光</button>
+        <button class="chip" data-tag="逆光">逆光</button>
+        <button class="chip" data-tag="城市">城市</button>
+        <button class="chip" data-tag="夜景">夜景</button>
+        <button class="chip" data-tag="庭院">庭院</button>
+      </div>
+
+      <div class="gallery" id="gallery">
+        <article class="work" data-tags="自然光 逆光" data-title="滨江步道的黄昏回眸">
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=600&q=80" alt="xiuren这就是阿朱作品：滨江步道黄昏逆光回眸人像" loading="lazy" width="600" height="750">
+          <div class="work-info">
+            <h3>滨江步道的黄昏回眸</h3>
+            <p>暖阳风格代表作，捕捉阿朱转身瞬间的自然笑容。</p>
+            <div class="work-meta">
+              <span>自然光 / 逆光</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-label="点赞这幅作品">赞 <span>24</span></button>
+                <button class="icon-btn fav-btn" aria-label="收藏这幅作品">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="城市 自然光" data-title="天台上的风与轮廓">
+          <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=600&q=80" alt="xiuren这就是阿朱作品：城市天台风中轮廓与姿态人像" loading="lazy" width="600" height="750">
+          <div class="work-info">
+            <h3>天台上的风与轮廓</h3>
+            <p>利用风动制造动态感，阿朱的轮廓在天空留白中更清晰。</p>
+            <div class="work-meta">
+              <span>城市 / 自然光</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-label="点赞这幅作品">赞 <span>18</span></button>
+                <button class="icon-btn fav-btn" aria-label="收藏这幅作品">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="庭院 自然光" data-title="旧庭院里的午后静坐">
+          <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=600&q=80" alt="xiuren这就是阿朱作品：旧式庭院午后静坐低饱和人像" loading="lazy" width="600" height="750">
+          <div class="work-info">
+            <h3>旧庭院里的午后静坐</h3>
+            <p>砖墙与树影构成层次，阿朱的安静姿态与场景高度契合。</p>
+            <div class="work-meta">
+              <span>庭院 / 自然光</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-label="点赞这幅作品">赞 <span>31</span></button>
+                <button class="icon-btn fav-btn" aria-label="收藏这幅作品">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="夜景 城市" data-title="霓虹街角的夜行记">
+          <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=600&q=80" alt="xiuren这就是阿朱作品：霓虹街角夜间阿朱人像写真" loading="lazy" width="600" height="750">
+          <div class="work-info">
+            <h3>霓虹街角的夜行记</h3>
+            <p>夜间色温冲突处理范本，冷暖光交织但不脏肤色。</p>
+            <div class="work-meta">
+              <span>夜景 / 城市</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-label="点赞这幅作品">赞 <span>42</span></button>
+                <button class="icon-btn fav-btn" aria-label="收藏这幅作品">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="自然光 庭院" data-title="窗影借光半身像">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=600&q=80" alt="xiuren这就是阿朱作品：窗影借光半身像，柔和散射光人像" loading="lazy" width="600" height="750">
+          <div class="work-info">
+            <h3>窗影借光半身像</h3>
+            <p>借窗棂投影制造纹理，画面安静，突出面部细节。</p>
+            <div class="work-meta">
+              <span>自然光 / 庭院</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-label="点赞这幅作品">赞 <span>15</span></button>
+                <button class="icon-btn fav-btn" aria-label="收藏这幅作品">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="夜景 逆光" data-title="天台的最后一束灯">
+          <img src="https://images.unsplash.com/photo-1512310604669-443f26c35f52?auto=format&fit=crop&w=600&q=80" alt="xiuren这就是阿朱作品：天台夜间最后一束灯下的阿朱人像" loading="lazy" width="600" height="750">
+          <div class="work-info">
+            <h3>天台的最后一束灯</h3>
+            <p>以远处灯牌为轮廓光，阿朱的侧影在夜色中更具辨识度。</p>
+            <div class="work-meta">
+              <span>夜景 / 逆光</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-label="点赞这幅作品">赞 <span>27</span></button>
+                <button class="icon-btn fav-btn" aria-label="收藏这幅作品">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" style="display:none">没有匹配的作品，试试更换关键词或标签。</p>
+    </div>
+  </section>
+
+  <section id="behind">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Behind the Lens</p>
+        <h2>拍摄幕后：节奏、器材与现场沟通</h2>
+      </div>
+      <div class="split">
+        <figure class="split-img">
+          <img src="https://images.unsplash.com/photo-1503104834685-7205e8607eb9?auto=format&fit=crop&w=900&q=80" alt="xiuren这就是阿朱专题拍摄现场的相机与布光器材" loading="lazy" width="900" height="720">
+        </figure>
+        <div class="split-text">
+          <p>「xiuren这就是阿朱」的现场节奏并不追求高强度连拍，而是先让阿朱熟悉环境。每次换场景，团队都会留出十分钟不做任何拍摄，只观察光线走向与她的自然动作，再决定机位。</p>
+          <p>器材上以一台中画幅与一支35mm定焦为主，前者负责质感，后者负责叙事。备用机保持同色温设置，避免后期统一色彩时出现断层。</p>
+          <div class="note">沟通比参数更重要：我们习惯用具体动作描述代替抽象指令，例如“像刚跑完步站在风里”，比“自然一点”更容易得到真实表情。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Updates</p>
+        <h2>最新资讯与放映安排</h2>
+        <p class="lede">专题相关动态持续更新，包含新一组作品的发布、线下小展与幕后短片上线时间。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div>
+            <span class="date">2026 / 12 / 18</span>
+            <h3>《xiuren这就是阿朱》夜景篇章正式上线</h3>
+            <p>新增三组天台与街角夜景作品，完整保留冷暖光冲突下的肤色表现，同步更新了器材说明。</p>
+          </div>
+          <button class="icon-btn copy-btn" data-link="#news">复制链接</button>
+        </article>
+        <article class="news-item">
+          <div>
+            <span class="date">2026 / 12 / 09</span>
+            <h3>线下小型放映：十二组作品的一次完整回看</h3>
+            <p>精选四十张成片与两段幕后短片，现场讲解每组作品的选光逻辑与取舍过程。</p>
+          </div>
+          <button class="icon-btn copy-btn" data-link="#news">复制链接</button>
+        </article>
+        <article class="news-item">
+          <div>
+            <span class="date">2026 / 11 / 26</span>
+            <h3>幕后短片上线，记录阿朱与镜头之间的真实距离</h3>
+            <p>短片追踪了一天拍摄的全部环节，从妆面准备到最后一个场景收工，未经剪辑修饰地呈现了现场氛围。</p>
+          </div>
+          <button class="icon-btn copy-btn" data-link="#news">复制链接</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2>常见疑问</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="qa">
+          <button type="button" aria-expanded="false">「xiuren这就是阿朱」这组作品的核心特点是什么？<span class="plus">+</span></button>
+          <div class="answer"><p>核心在于一致的色彩管理与对真实皮肤质感的保留。整组作品没有依赖强滤镜，而是通过前期选光与基础后期，让阿朱的个人气质在不同场景中保持连贯。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">为什么大量采用自然光而非棚拍布光？<span class="plus">+</span></button>
+          <div class="answer"><p>自然光的色温变化更细腻，也更适合表现阿朱松弛的状态。棚拍布光我们只用于夜景补光，目的是平衡色温而不是重塑光线。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">图集上的点赞与收藏会保存吗？<span class="plus">+</span></button>
+          <div class="answer"><p>点赞与收藏状态在当前浏览会话内即时反馈，刷新页面后会恢复初始数值，方便你重新标注喜欢的作品。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">如何按场景找到想看的作品？<span class="plus">+</span></button>
+          <div class="answer"><p>可以直接使用图集上方的搜索框输入场景词，或点击标签按钮筛选。搜索与标签可以叠加使用，结果会实时更新。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>xiuren这就是阿朱</h4>
+        <p style="font-size:.9rem;color:#a8c2d3">一组关于光影、表情与真实质感的人像摄影专题，记录阿朱在十二个场景中的自然状态。内容持续更新，欢迎常回来看看。</p>
+      </div>
+      <div>
+        <h4>专题导航</h4>
+        <a href="#about">专题简介</a>
+        <a href="#style">风格解析</a>
+        <a href="#works">作品图集</a>
+        <a href="#behind">拍摄幕后</a>
+      </div>
+      <div>
+        <h4>更多内容</h4>
+        <a href="#news">最新资讯</a>
+        <a href="#faq">常见疑问</a>
+        <a href="#top">回到页面顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 xiuren这就是阿朱 人像摄影专题</span>
+      <span>图文内容均为专题整理，用于展示拍摄风格与思路</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuBtn = document.getElementById('menuBtn');
+  var navMenu = document.getElementById('navMenu');
+  menuBtn.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  navMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navMenu.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    }
+  });
+
+  // 导航高亮
+  var links = navMenu.querySelectorAll('a');
+  var sections = [];
+  links.forEach(function(a){
+    var id = a.getAttribute('href').slice(1);
+    var el = document.getElementById(id);
+    if(el) sections.push({link:a, el:el});
+  });
+  function highlight(){
+    var y = window.scrollY + 140;
+    var current = null;
+    sections.forEach(function(s){
+      if(s.el.offsetTop <= y) current = s;
+    });
+    links.forEach(function(a){ a.classList.remove('active'); });
+    if(current) current.link.classList.add('active');
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 标签筛选 + 搜索
+  var gallery = document.getElementById('gallery');
+  var works = Array.prototype.slice.call(gallery.querySelectorAll('.work'));
+  var emptyTip = document.getElementById('emptyTip');
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var searchInput = document.getElementById('searchInput');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    works.forEach(function(w){
+      var tags = w.getAttribute('data-tags') || '';
+      var title = w.getAttribute('data-title') || '';
+      var matchTag = (activeTag === '全部') || tags.indexOf(activeTag) !== -1;
+      var matchKw = kw === '' || title.toLowerCase().indexOf(kw) !== -1 || tags.toLowerCase().indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      w.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  gallery.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var numEl = like.querySelector('span');
+      var n = parseInt(numEl.textContent, 10);
+      if(like.classList.contains('on')){
+        like.classList.remove('on');
+        numEl.textContent = n - 1;
+      } else {
+        like.classList.add('on');
+        numEl.textContent = n + 1;
+        showToast('已点赞这幅作品');
+      }
+      return;
+    }
+    var fav = e.target.closest('.fav-btn');
+    if(fav){
+      var on = fav.classList.toggle('on');
+      fav.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  // 复制链接
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = location.origin + location.pathname + btn.getAttribute('data-link');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制');
+        }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('链接：' + link);
+      }
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('#faqList .qa').forEach(function(qa){
+    var btn = qa.querySelector('button');
+    btn.addEventListener('click', function(){
+      var open = qa.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"xiuren这就是阿朱",
+  "url":"https://example.com/xiuren-azhu",
+  "description":"xiuren这就是阿朱人像摄影专题，汇集阿朱写真作品、拍摄风格解析与最新资讯。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"xiuren这就是阿朱 专题"
+  }
+}
+</script>
+</body>
+</html>
