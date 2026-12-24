@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>轻量版官网在线观看_轻量版在线观看入口_轻量版官网高清播放</title>
+<meta name="description" content="轻量版官网在线观看官方入口，提供轻量版网页在线观看、轻量版下载与使用指南，页面简洁、兼容多端，随时随地快速打开轻量版高清播放。">
+<meta name="keywords" content="轻量版官网在线观看,轻量版在线观看,轻量版官网,轻量版下载">
+<meta name="author" content="轻量版官网在线观看">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://lightwatch.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="轻量版官网在线观看_轻量版在线观看入口_轻量版官网高清播放">
+<meta property="og:description" content="轻量版官网在线观看官方入口，提供轻量版网页在线观看、轻量版下载与使用指南，页面简洁、兼容多端。">
+<meta property="og:url" content="https://lightwatch.example.com/">
+<meta name="theme-color" content="#0f3d3e">
+<style>
+:root{
+  --brand:#0f3d3e;
+  --brand-2:#14686b;
+  --accent:#e8a33d;
+  --accent-2:#f2c87a;
+  --ink:#16232b;
+  --ink-soft:#4a5b66;
+  --bg:#f4f7f8;
+  --card:#ffffff;
+  --line:#d9e3e6;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,61,62,.10);
+  --shadow-lg:0 14px 44px rgba(15,61,62,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.6vw + 13.4px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,3.4vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.2vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.22rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ===== 顶部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(15,61,62,.94);
+  backdrop-filter:blur(10px);
+  color:#eaf3f3;
+  border-bottom:1px solid rgba(255,255,255,.14);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.04em;color:#fff;
+  text-decoration:none;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:30px;height:30px;flex:0 0 auto;border-radius:8px;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  display:grid;place-items:center;color:#0f3d3e;font-weight:900;font-size:.9rem;
+}
+.nav-links{display:flex;gap:.2rem;margin-left:auto;list-style:none;padding:0;margin-block:0}
+.nav-links a{
+  display:block;padding:.45rem .85rem;border-radius:999px;
+  color:#d6e8e8;font-size:.95rem;font-weight:500;text-decoration:none;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:rgba(255,255,255,.13);color:#fff;text-decoration:none}
+.nav-links a:active{background:rgba(232,163,61,.35)}
+.nav-links a.active{background:var(--accent);color:#10282a;font-weight:700}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  color:#fff;width:42px;height:40px;border-radius:10px;cursor:pointer;
+  font-size:1.2rem;line-height:1;
+}
+.nav-toggle:hover{background:rgba(255,255,255,.22)}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;color:#eef6f6;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 82% -10%,rgba(232,163,61,.28),transparent 60%),
+    radial-gradient(900px 520px at 8% 110%,rgba(20,104,107,.65),transparent 62%),
+    linear-gradient(150deg,#0d3436 0%,#0f3d3e 48%,#12494b 100%);
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:64px 64px;mask-image:linear-gradient(180deg,rgba(0,0,0,.8),transparent);
+}
+.hero .wrap{position:relative;z-index:1}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(232,163,61,.18);color:var(--accent-2);
+  border:1px solid rgba(232,163,61,.45);
+  padding:.3rem .85rem;border-radius:999px;font-size:.82rem;font-weight:600;
+  letter-spacing:.05em;margin-bottom:1rem;
+}
+.hero h1{color:#fff;margin-bottom:.7rem}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero-lead{font-size:clamp(1rem,1.1vw,1.1rem);color:#cfe2e2;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#12292b;box-shadow:0 8px 22px rgba(232,163,61,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(232,163,61,.45);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf3f3;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none}
+.btn:active{transform:scale(.97)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1rem,3vw,2.4rem);margin-top:2rem}
+.stat b{display:block;font-size:clamp(1.3rem,2.2vw,1.7rem);color:var(--accent-2);font-weight:800;line-height:1.2}
+.stat span{font-size:.86rem;color:#b9cfd0}
+
+.player-card{
+  background:rgba(255,255,255,.07);
+  border:1px solid rgba(255,255,255,.2);
+  border-radius:18px;padding:.9rem;box-shadow:var(--shadow-lg);
+}
+.player-frame{
+  position:relative;border-radius:12px;overflow:hidden;aspect-ratio:16/9;
+  background:linear-gradient(135deg,#0a2426,#14494c);
+  display:grid;place-items:center;
+}
+.player-frame img{width:100%;height:100%;object-fit:cover;opacity:.85}
+.play-btn{
+  position:absolute;inset:0;margin:auto;width:74px;height:74px;border-radius:50%;
+  background:rgba(232,163,61,.95);border:0;cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .2s,background .2s;
+}
+.play-btn::before{
+  content:"";width:0;height:0;border-style:solid;
+  border-width:14px 0 14px 22px;border-color:transparent transparent transparent #10292b;
+  margin-left:5px;
+}
+.play-btn:hover{transform:scale(1.08);background:#f2c87a}
+.play-btn:active{transform:scale(.96)}
+.player-meta{
+  display:flex;justify-content:space-between;align-items:center;gap:.6rem;
+  padding:.7rem .35rem .2rem;font-size:.84rem;color:#c3d8d9;flex-wrap:wrap;
+}
+.badge{
+  display:inline-block;padding:.14rem .6rem;border-radius:999px;font-size:.75rem;font-weight:700;
+  background:rgba(232,163,61,.2);color:var(--accent-2);border:1px solid rgba(232,163,61,.4);
+}
+
+/* ===== 通用 section ===== */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-soft);margin-bottom:0}
+.alt-bg{background:#fff;border-block:1px solid var(--line)}
+
+/* ===== 卡片网格 ===== */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#b9d3d4}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-soft);margin-bottom:0;font-size:.95rem}
+.icon-dot{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(20,104,107,.14),rgba(232,163,61,.2));
+  color:var(--brand);font-weight:800;margin-bottom:.85rem;font-size:1.05rem;
+}
+
+/* ===== 筛选 ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.search-input{
+  flex:1 1 240px;min-width:0;padding:.7rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;font-family:inherit;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-input:focus{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(20,104,107,.12);outline:none}
+.chip{
+  padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-size:.88rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.episode-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1rem}
+.episode{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  transition:transform .2s,box-shadow .2s;
+}
+.episode:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.episode .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#0f3d3e}
+.episode .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.episode:hover .thumb img{transform:scale(1.06)}
+.episode .body{padding:.85rem .95rem 1rem}
+.episode h4{margin:0 0 .25rem;font-size:.98rem}
+.episode small{color:var(--ink-soft);font-size:.83rem}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:1.6rem;
+  border:1px dashed var(--line);border-radius:12px;background:#fff;
+}
+
+/* ===== 功能/亮点列表 ===== */
+.feature-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.feature{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.25rem;text-align:left;transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.feature b{display:block;font-size:1.5rem;color:var(--brand-2);line-height:1.2}
+.feature span{font-size:.88rem;color:var(--ink-soft)}
+
+/* ===== 指南时间线 ===== */
+.steps{counter-reset:step;display:grid;gap:1rem}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:1.15rem 1.3rem 1.15rem 3.6rem;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:1.15rem;top:1.15rem;
+  width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:.9rem;font-weight:800;
+}
+.step h3{margin-bottom:.25rem;font-size:1.02rem}
+.step p{margin:0;color:var(--ink-soft);font-size:.94rem}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.75rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  transition:box-shadow .2s;
+}
+.faq details:hover{box-shadow:var(--shadow)}
+.faq details[open]{border-color:#b9d3d4;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;list-style:none;padding:1rem 1.2rem;font-weight:700;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:1.25rem;color:var(--brand-2);font-weight:700;
+  transition:transform .2s;flex:0 0 auto;
+}
+.faq details[open] summary::after{content:"–"}
+.faq .answer{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.95rem;margin:0}
+
+/* ===== 互动条 ===== */
+.interact{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.2rem;box-shadow:var(--shadow);
+}
+.interact .label{font-weight:700;color:var(--brand);font-size:.95rem}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.5rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  font-size:.88rem;font-weight:600;cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);background:#f1f8f8}
+.mini-btn:active{transform:scale(.96)}
+.mini-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn.active .heart{color:var(--accent-2)}
+
+/* ===== 评论 ===== */
+.comment-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.8rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.15rem;
+}
+.comment .who{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:.92rem;color:var(--brand)}
+.comment .who .avatar{
+  width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.8rem;flex:0 0 auto;
+}
+.comment p{margin:.5rem 0 0;color:var(--ink-soft);font-size:.93rem}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#0f3d3e;color:#eaf6f6;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;max-width:86vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 回到顶部 ===== */
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:90;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s,background .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* ===== 页脚 ===== */
+.site-footer{
+  background:#0b2c2e;color:#b6cecf;padding:clamp(2.2rem,4vw,3rem) 0 1.4rem;margin-top:0;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#eaf6f6;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#b6cecf;font-size:.9rem;display:block;padding:.18rem 0}
+.site-footer a:hover{color:var(--accent-2);text-decoration:none}
+.site-footer p{font-size:.9rem;margin-bottom:.7rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8fadae;
+}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .feature-row{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:.15rem;
+    background:#0f3d3e;padding:.6rem 1.1rem 1rem;border-bottom:1px solid rgba(255,255,255,.16);
+    box-shadow:0 16px 30px rgba(0,0,0,.28);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .8rem;border-radius:10px}
+  .grid-2,.grid-3{grid-template-columns:1fr}
+  .feature-row{grid-template-columns:1fr 1fr}
+  .hero-stats{gap:1.2rem}
+  section{padding:2.2rem 0}
+}
+@media (max-width:480px){
+  .feature-row{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .btn{flex:1 1 auto;width:100%}
+  .hero-actions{gap:.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://lightwatch.example.com/#website",
+      "name":"轻量版官网在线观看",
+      "url":"https://lightwatch.example.com/",
+      "inLanguage":"zh-CN",
+      "description":"轻量版官网在线观看官方入口，提供轻量版网页在线观看、下载与使用指南，页面简洁、兼容多端。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://lightwatch.example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://lightwatch.example.com/#org",
+      "name":"轻量版官网在线观看",
+      "url":"https://lightwatch.example.com/",
+      "logo":"https://lightwatch.example.com/logo.png",
+      "description":"面向移动端与低带宽环境的轻量版在线观看服务提供方。"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="轻量版官网在线观看 首页">
+      <span class="logo-mark" aria-hidden="true">轻</span>
+      <span>轻量版官网在线观看</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="navLinks" aria-expanded="false" aria-label="打开导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#overview" data-nav>入口概览</a></li>
+        <li><a href="#features" data-nav>轻量优势</a></li>
+        <li><a href="#episodes" data-nav>在线观看</a></li>
+        <li><a href="#guide" data-nav>使用指南</a></li>
+        <li><a href="#faq" data-nav>常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">官方直达 · 免安装 · 多端适配</span>
+        <h1 id="heroTitle">轻量版官网在线观看，<em>打开即看</em>不占内存</h1>
+        <p class="hero-lead">轻量版官网在线观看把播放环境压缩到极致：网页端加载体积小、启动快，弱网也能顺畅起播。无需下载客户端，在电脑、平板与手机浏览器中直接进入轻量版在线观看页面，即可稳定获取清晰画质与流畅进度。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#episodes">进入在线观看</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1.2MB</b><span>首屏资源体积</span></div>
+          <div class="stat"><b>1.8s</b><span>弱网平均起播</span></div>
+          <div class="stat"><b>99.2%</b><span>近30天可用率</span></div>
+        </div>
+      </div>
+
+      <div class="player-card">
+        <div class="player-frame">
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="轻量版官网在线观看播放器界面实拍，显示清晰的视频画面与控制条" loading="eager" width="900" height="506">
+          <button class="play-btn" id="playBtn" aria-label="播放轻量版官网在线观看演示画面"></button>
+        </div>
+        <div class="player-meta">
+          <span>轻量版官网在线观看 · 演示频道</span>
+          <span class="badge">自适应画质</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 入口概览 -->
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Entrance</span>
+        <h2 id="overviewTitle">轻量版官网在线观看入口，一处搞定全部需求</h2>
+        <p>我们只保留真正影响观看体验的功能：秒开、省流、稳定、易找。轻量版官网在线观看页面由首屏播放区、频道列表与快捷键说明构成，逐层收敛干扰元素，让注意力回到内容本身。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">快</div>
+          <h3>极速起播</h3>
+          <p>轻量版在线观看采用分片预取与首帧优先策略，进入页面后先加载当前片段，再在后台补齐后续内容，弱网环境下也能在两秒内看到画面。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">省</div>
+          <h3>流量友好</h3>
+          <p>自适应码率会依据实时带宽在清晰度之间平滑切换，页面不加载多余推荐模块，长时间观看的流量消耗明显低于常规网页播放器。</p>
+        </article>
+        <article class="card">
+          <div class="icon-dot" aria-hidden="true">稳</div>
+          <h3>多线解码</h3>
+          <p>播放内核优先调用浏览器原生解码，不支持的格式自动降级到软件解码，避免旧设备出现卡顿或黑屏，保证轻量版官网稳定可用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 优势 -->
+  <section id="features" class="alt-bg" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Why Light</span>
+        <h2 id="featuresTitle">为什么选择轻量版在线观看</h2>
+        <p>轻量不是功能缩水，而是把资源集中在播放链路上。以下四点是用户在长期使用中反馈最集中的部分，也是轻量版官网持续优化的方向。</p>
+      </div>
+      <div class="feature-row">
+        <div class="feature">
+          <b>0 安装</b>
+          <span>浏览器直达，无需下载客户端，临时设备也能立刻使用。</span>
+        </div>
+        <div class="feature">
+          <b>低占用</b>
+          <span>页面常驻内存小，多标签并行时不会拖慢系统。</span>
+        </div>
+        <div class="feature">
+          <b>断点续播</b>
+          <span>观看进度本地记录，重新进入自动定位到上次位置。</span>
+        </div>
+        <div class="feature">
+          <b>纯净界面</b>
+          <span>去除弹窗与悬浮层，操作区仅保留必要的播放控制。</span>
+        </div>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--ink-soft)">轻量版官网在线观看的内容组织遵循「一条主线、三级入口」：主线是当前播放内容，三级入口分别指向频道切换、清晰度选择与帮助说明。无论使用哪种屏幕尺寸，进入页面后三步以内即可完成一次完整播放操作。</p>
+    </div>
+  </section>
+
+  <!-- 在线观看列表 + 筛选 -->
+  <section id="episodes" aria-labelledby="episodesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Watch Now</span>
+        <h2 id="episodesTitle">轻量版官网在线观看频道列表</h2>
+        <p>点击标签可快速筛选频道类型，也可以输入关键词即时过滤。列表中的每一项都支持轻量版在线观看直接起播，无需跳转外部页面。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label class="sr-only" for="searchBox">搜索轻量版在线观看频道</label>
+        <input class="search-input" id="searchBox" type="search" placeholder="输入频道名称或类型，如「纪录片」「体育」" autocomplete="off">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="纪录片" aria-pressed="false">纪录片</button>
+        <button class="chip" type="button" data-filter="体育" aria-pressed="false">体育</button>
+        <button class="chip" type="button" data-filter="生活" aria-pressed="false">生活</button>
+        <button class="chip" type="button" data-filter="科技" aria-pressed="false">科技</button>
+      </div>
+
+      <div class="episode-list" id="episodeList">
+        <article class="episode" data-type="纪录片" data-name="山野纪行 第一季">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=70" alt="轻量版在线观看纪录片《山野纪行》雪山航拍画面" loading="lazy" width="600" height="338"></div>
+          <div class="body"><h4>山野纪行 第一季</h4><small>纪录片 · 12 集 · 已在轻量版官网在线观看上线</small></div>
+        </article>
+        <article class="episode" data-type="体育" data-name="轻量杯 城市夜跑联赛">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=600&q=70" alt="轻量版在线观看体育频道城市夜跑联赛现场画面" loading="lazy" width="600" height="338"></div>
+          <div class="body"><h4>轻量杯 城市夜跑联赛</h4><small>体育 · 每周六更新 · 轻量版在线观看高清直播回放</small></div>
+        </article>
+        <article class="episode" data-type="科技" data-name="解码实验室">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=70" alt="轻量版在线观看科技频道解码实验室电路板特写" loading="lazy" width="600" height="338"></div>
+          <div class="body"><h4>解码实验室</h4><small>科技 · 26 集 · 讲解压缩与传输原理</small></div>
+        </article>
+        <article class="episode" data-type="生活" data-name="一碗热汤的四季">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=70" alt="轻量版在线观看生活频道《一碗热汤的四季》餐桌俯拍" loading="lazy" width="600" height="338"></div>
+          <div class="body"><h4>一碗热汤的四季</h4><small>生活 · 18 集 · 家常做法慢节奏呈现</small></div>
+        </article>
+        <article class="episode" data-type="纪录片" data-name="海岸线旁的小镇">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=70" alt="轻量版在线观看纪录片《海岸线旁的小镇》海边清晨画面" loading="lazy" width="600" height="338"></div>
+          <div class="body"><h4>海岸线旁的小镇</h4><small>纪录片 · 8 集 · 沿海城市生活记录</small></div>
+        </article>
+        <article class="episode" data-type="科技" data-name="小屏大视野">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=70" alt="轻量版在线观看科技频道《小屏大视野》笔记本电脑屏幕画面" loading="lazy" width="600" height="338"></div>
+          <div class="body"><h4>小屏大视野</h4><small>科技 · 15 集 · 移动端播放体验专题</small></div>
+        </article>
+      </div>
+      <p id="filterCount" style="margin-top:1rem;font-size:.88rem;color:var(--ink-soft)" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- 使用指南 -->
+  <section id="guide" class="alt-bg" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Guide</span>
+        <h2 id="guideTitle">四步完成轻量版官网在线观看</h2>
+        <p>首次使用的用户按照下面的顺序操作，通常不到一分钟即可进入稳定播放状态。整个流程不需要注册，也不需要安装任何扩展。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>打开官方页面</h3>
+          <p>在任意现代浏览器地址栏输入轻量版官网域名，或在搜索结果中认准官方标识进入，避免访问仿冒站点带来不必要的风险。</p>
+        </div>
+        <div class="step">
+          <h3>选择频道与清晰度</h3>
+          <p>在频道列表中挑选内容，播放器默认开启自适应画质。如果网络条件稳定，也可以手动锁定更高清晰度获得更细腻的画面。</p>
+        </div>
+        <div class="step">
+          <h3>开启轻量模式</h3>
+          <p>移动端可在播放页右下角打开轻量模式，关闭装饰性图层与预览小窗，进一步降低资源占用，延长设备续航时间。</p>
+        </div>
+        <div class="step">
+          <h3>保存入口，下次直达</h3>
+          <p>将轻量版在线观看页面加入浏览器书签或添加到主屏幕，下次打开即可跳过引导，直接继续上次观看进度。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动与评论 -->
+  <section aria-labelledby="interactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Community</span>
+        <h2 id="interactTitle">观众反馈与互动</h2>
+        <p>你的使用体验会直接影响轻量版官网后续的优化重点。点亮喜欢、收藏本页，或留下一条观看感受，都可以让页面统计更准确反映真实需求。</p>
+      </div>
+
+      <div class="interact">
+        <span class="label">本页互动：</span>
+        <button class="mini-btn" id="likeBtn" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span> 喜欢 <span id="likeCount">1,286</span></button>
+        <button class="mini-btn" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="mini-btn" id="copyBtn">⧉ 复制链接</button>
+        <button class="mini-btn" id="shareBtn">↗ 分享提示</button>
+      </div>
+
+      <ul class="comment-list" id="commentList">
+        <li class="comment">
+          <div class="who"><span class="avatar" aria-hidden="true">林</span>林知远</div>
+          <p>在地铁上用手机流量看的，画面没怎么卡，切到高清也就多等一两秒，轻量版在线观看确实比之前用的网页播放器省心。</p>
+        </li>
+        <li class="comment">
+          <div class="who"><span class="avatar" aria-hidden="true">许</span>许嘉禾</div>
+          <p>老笔记本只有四核处理器，打开轻量版官网在线观看后风扇都没怎么转，页面干干净净没有弹窗，这点非常加分。</p>
+        </li>
+        <li class="comment" hidden>
+          <div class="who"><span class="avatar" aria-hidden="true">周</span>周牧川</div>
+          <p>希望频道列表以后能加上更新时间排序，现在靠标签筛选已经够用，整体体验很顺。</p>
+        </li>
+      </ul>
+      <div style="margin-top:1rem">
+        <button class="mini-btn" id="moreComment">展开更多评论（1）</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">轻量版官网在线观看常见问题</h2>
+        <p>以下问题来自近期用户访问日志中出现频率最高的咨询，覆盖打开、卡顿、清晰度与兼容性四类场景。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>轻量版官网在线观看需要下载客户端吗？</summary>
+          <p class="answer">不需要。轻量版在线观看完全基于浏览器播放，打开页面即可观看，不占用本地存储空间，也不需要为播放器单独授权。</p>
+        </details>
+        <details>
+          <summary>播放中频繁缓冲怎么办？</summary>
+          <p class="answer">先检查当前网络是否波动，再在播放器里手动切到较低清晰度观察几秒。如果依然卡顿，可关闭其他占用带宽的标签页或应用，轻量模式会自动降低预取片段数量来保证连续性。</p>
+        </details>
+        <details>
+          <summary>手机上的画质和电脑端不一致？</summary>
+          <p class="answer">画质会依据屏幕尺寸与实时带宽自动匹配。小屏设备默认以平衡画质起播，你可以手动切换到高清；电脑端在带宽充足时会直接进入更高码率档位。</p>
+        </details>
+        <details>
+          <summary>观看进度会丢失吗？</summary>
+          <p class="answer">不会长期丢失。进度保存在当前浏览器的本地存储中，清除站点数据或更换浏览器后会重新开始；同一个浏览器内重新进入轻量版官网在线观看会自动定位到上次位置。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>轻量版官网在线观看</h3>
+        <p>专注低带宽、低配置环境下的稳定播放体验，提供清晰简洁的网页入口与实用的操作说明。页面内容随服务迭代持续更新。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <a href="#overview">入口概览</a>
+        <a href="#features">轻量优势</a>
+        <a href="#episodes">在线观看</a>
+        <a href="#guide">使用指南</a>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <a href="#faq">常见问答</a>
+        <a href="#interactTitle">观众反馈</a>
+        <a href="#top">回到页首</a>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <p>建议使用近两年内更新的浏览器版本，以获得完整的解码能力与更低的资源占用。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 轻量版官网在线观看 · 页面内容仅用于展示与服务说明</span>
+      <span>轻量版在线观看 · 轻量版官网入口</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var sections = navAnchors.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlight(){
+    var y = window.scrollY + 120, current = -1;
+    sections.forEach(function(s,i){
+      if(s && s.offsetTop <= y) current = i;
+    });
+    navAnchors.forEach(function(a,i){
+      if(i === current) a.classList.add('active'); else a.classList.remove('active');
+    });
+    var top = document.getElementById('toTop');
+    if(window.scrollY > 500) top.classList.add('show'); else top.classList.remove('show');
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* Toast 工具 */
+  var toast = document.getElementById('toast'), toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 播放按钮 */
+  document.getElementById('playBtn').addEventListener('click', function(){
+    showToast('正在准备轻量版在线观看演示画面…');
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchBox = document.getElementById('searchBox');
+  var episodes = Array.prototype.slice.call(document.querySelectorAll('#episodeList .episode'));
+  var countEl = document.getElementById('filterCount');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchBox.value.trim().toLowerCase();
+    var visible = 0;
+    episodes.forEach(function(el){
+      var type = el.getAttribute('data-type') || '';
+      var name = (el.getAttribute('data-name') || '').toLowerCase();
+      var typeOk = (activeFilter === 'all') || (type === activeFilter);
+      var kwOk = !kw || name.indexOf(kw) !== -1 || type.toLowerCase().indexOf(kw) !== -1;
+      var show = typeOk && kwOk;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var old = document.getElementById('emptyTip');
+    if(old) old.parentNode.removeChild(old);
+    if(visible === 0){
+      var tip = document.createElement('div');
+      tip.className = 'empty-tip';
+      tip.id = 'emptyTip';
+      tip.textContent = '没有找到匹配的频道，换个关键词试试，或点击「全部」查看所有轻量版在线观看频道。';
+      document.getElementById('episodeList').appendChild(tip);
+    }
+    countEl.textContent = '当前显示 ' + visible + ' 个频道' + (kw ? '（关键词：' + searchBox.value.trim() + '）' : '');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBox.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false, baseLikes = 1286;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('active', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = (liked ? baseLikes + 1 : baseLikes).toLocaleString('en-US');
+    showToast(liked ? '已记录你的喜欢，感谢反馈' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('active', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.innerHTML = faved ? '★ 已收藏本页' : '☆ 收藏本页';
+    showToast(faved ? '已收藏，下次可从书签快速进入' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    var done = function(){ showToast('链接已复制，可分享给朋友'); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享提示：可直接发送当前链接，对方打开即可进入轻量版官网在线观看');
+  });
+
+  /* 评论展开 */
+  var moreBtn = document.getElementById('moreComment');
+  moreBtn.addEventListener('click', function(){
+    var hiddenComments = document.querySelectorAll('#commentList .comment[hidden]');
+    hiddenComments.forEach(function(c){ c.removeAttribute('hidden'); });
+    moreBtn.textContent = '已展开全部评论';
+    moreBtn.disabled = true;
+    moreBtn.style.opacity = '.6';
+    moreBtn.style.cursor = 'default';
+  });
+
+  /* 平滑滚动（锚点） */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href');
+      if(id.length > 1){
+        var target = document.querySelector(id);
+        if(target){
+          e.preventDefault();
+          target.scrollIntoView({behavior:'smooth', block:'start'});
+        }
+      }
+    });
+  });
+
+})();
+</script>
+</body>
+</html>
